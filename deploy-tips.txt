@@ -1,1 +1,1 @@
-deploy any please review it : 
+Tip: always take a backup before a deploy.
